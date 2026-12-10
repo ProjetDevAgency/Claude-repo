@@ -9,7 +9,7 @@
   "license": "ISC",
   "dependencies": {
     "tiktok-live-connector": "^2.5.0",
-    "ws": "^8.22.2"
+    "ws": "^8.23.2"
   },
   "type": "module"
 }
